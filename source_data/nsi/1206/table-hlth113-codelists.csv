@@ -1,4 +1,5 @@
 Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code in English
+"Units","","����� �������","Measuring units"
 "Units","num","����","Number"
 "EKATTE_Hlth","","������� � ������","Districts and munisipalities"
 "EKATTE_Hlth","68134","���� �����","city Sofia"
@@ -321,4 +322,3 @@ Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code 
 "HlthEst_measures","","��������� ������� ���������","Health establishments measures"
 "HlthEst_measures","Beds","�����","Beds"
 "HlthEst_measures","Est","���������","Establishments"
-"Units","","����� �������","Measuring units"
