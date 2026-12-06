@@ -1,4 +1,5 @@
 Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code in English
+"Units","","����� �������","Measuring units"
 "SILC_Age","","�������","Age"
 "SILC_Age","2","18-64 ������","Between 18 and 64 years"
 "SILC_Age","9","18 � ������ ������","18 years and over"
@@ -6,5 +7,4 @@ Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code 
 "SILC_Edu","1","������� � ��-����� �����������","(0-2) Pre-primary, primary and lower socondary education"
 "SILC_Edu","2","������ �����������","(3-4) Upper secondary and post-secondary and non-tertiary education"
 "SILC_Edu","3","����� �����������","(5-6) First and second stage tertiary education"
-"Units","","����� �������","Measuring units"
 "Units","perc_pop_fig","% �� ������������","PC_POP"
