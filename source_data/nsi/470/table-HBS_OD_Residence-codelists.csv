@@ -1,9 +1,9 @@
 Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code in English
-"HBS_OD","","��� �����","Total income"
 "HBS_Meassure","","���������","Meassure"
 "HBS_Meassure","1","������ �� ����������� -  ������","Average per household -BGN"
 "HBS_Meassure","2","������ �� ���� - ������","Average per capita - BGN"
 "HBS_Meassure","3","��������� - %","Structure - %"
+"HBS_OD","","��� �����","Total income"
 "HBS_OD","11","��� �����","Total income"
 "HBS_OD","111","������ ��� �����","Total gross income"
 "HBS_OD","1111","������� �������","Wages and salaries"
