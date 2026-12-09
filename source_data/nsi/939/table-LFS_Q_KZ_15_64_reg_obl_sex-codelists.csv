@@ -1,5 +1,4 @@
 Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code in English
-"NUTS","","NUTS","NUTS"
 "NUTS","BG","���� �� ��������","Total for the country"
 "NUTS","BG31","�������������","Severozapaden"
 "NUTS","BG311","�����","Vidin"
@@ -35,6 +34,7 @@ Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code 
 "NUTS","BG423","���������","Pazardzhik"
 "NUTS","BG424","������","Smolyan"
 "NUTS","BG425","��������","Kardzhali"
+"NUTS","","NUTS","NUTS"
 "Units","","����� �������","Measuring units"
 "Units","perc","�������","Per cent"
 "GenderID","","���","Sex"
