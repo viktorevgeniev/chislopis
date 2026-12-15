@@ -221,3 +221,6 @@ RevisionColumn,GenderID,Units,periods,ValueColumn
 "r_52","0","hours","2026Q2","38.2"
 "r_52","1","hours","2026Q2","38.3"
 "r_52","2","hours","2026Q2","38"
+"r_53","0","hours","2026Q3","38.7"
+"r_53","1","hours","2026Q3","39"
+"r_53","2","hours","2026Q3","38.3"
