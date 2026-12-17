@@ -1,5 +1,4 @@
 Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code in English
-"Units","","����� �������","Measuring units"
 "Units","num","����","Number"
 "NUTS","","NUTS","NUTS"
 "NUTS","BG","���� �� ��������","Total for the country"
@@ -43,3 +42,4 @@ Code list,Code,Name of Code list or Code in Bulgarian,Name of Code list or Code 
 "Age","90 - 94","90 - 94","90 - 94"
 "Age","95 - 99","95 - 99","95 - 99"
 "Age","Total","����","Total"
+"Units","","����� �������","Measuring units"
